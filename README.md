@@ -13,3 +13,7 @@ This project demonstrates a simple Reinforcement Learning (RL) agent, a mouse, l
 *   **Python 3**: The programming language.
 *   **NumPy**: For numerical operations and array handling (Q-table).
 *   **Matplotlib**: For creating the visualization and animation.
+
+
+C:\Users\AvalPC\mouse_rl_viz\images\Figure_1.png
+
