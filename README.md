@@ -15,5 +15,3 @@ This project demonstrates a simple Reinforcement Learning (RL) agent, a mouse, l
 *   **Matplotlib**: For creating the visualization and animation.
 
 
-C:\Users\AvalPC\mouse_rl_viz\images\Figure_1.png
-
